@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Storyteller</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<meta name="theme-color" content="#14100c">
+</head>
+<body>
+
+<!-- Ecran 1: cod de invitație -->
+<section id="screen-gate" class="screen">
+  <h1>The Storyteller</h1>
+  <p class="tagline">O aventură scrisă de tine și povestită de AI.</p>
+  <input id="invite-code" type="text" placeholder="Cod de invitație" autocomplete="off">
+  <button id="btn-enter">Intră</button>
+  <p id="gate-error" class="error hidden"></p>
+</section>
+
+<!-- Ecran 2: setup poveste nouă + lista de salvări -->
+<section id="screen-setup" class="screen hidden">
+  <h1>Poveste nouă</h1>
+  <div class="field">
+    <label>Limba</label>
+    <div class="choices" id="lang-choices">
+      <button data-lang="ro" class="selected">Română</button>
+      <button data-lang="en">English</button>
+    </div>
+  </div>
+  <div class="field">
+    <label>Universul</label>
+    <div class="choices" id="scenario-choices">
+      <button data-scenario="fantasy" class="selected">🐉 Fantasy</button>
+      <button data-scenario="scifi">🚀 SF</button>
+      <button data-scenario="horror">👻 Horror</button>
+      <button data-scenario="detective">🕵️ Detectiv</button>
+      <button data-scenario="western">🤠 Western</button>
+    </div>
+  </div>
+  <div class="field">
+    <label for="hero-name">Numele eroului</label>
+    <input id="hero-name" type="text" placeholder="ex. Radu" autocomplete="off">
+  </div>
+  <button id="btn-start">Începe povestea</button>
+  <div id="saves-block" class="hidden">
+    <h2>Poveștile tale</h2>
+    <ul id="saves-list"></ul>
+  </div>
+</section>
+
+<!-- Ecran 3: jocul -->
+<section id="screen-game" class="screen hidden">
+  <header id="game-header">
+    <button id="btn-back" title="Înapoi la povești">←</button>
+    <span id="game-title"></span>
+  </header>
+  <div id="story-log"></div>
+  <form id="action-form">
+    <input id="action-input" type="text" placeholder="Ce faci?" autocomplete="off">
+    <button type="submit" id="btn-send">➤</button>
+  </form>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
