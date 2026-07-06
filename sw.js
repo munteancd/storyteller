@@ -1,4 +1,4 @@
-const CACHE = 'storyteller-v1'; // bump la ORICE modificare de frontend
+const CACHE = 'storyteller-v2'; // bump la ORICE modificare de frontend
 const ASSETS = ['.', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest',
                 'icons/icon-192.png', 'icons/icon-512.png'];
 

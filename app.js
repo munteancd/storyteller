@@ -191,8 +191,7 @@ async function enter() {
   $('gate-error').classList.add('hidden');
   $('btn-enter').disabled = true;
   try {
-    // validăm codul cu o cerere summarize goală (consumă 1 tură, acceptabil)
-    await api('/turn', { mode: 'summarize', lang: 'ro', scenario: 'fantasy', summary: '', history: [] });
+    await api('/auth', {}); // validare cod pură — fără LLM, fără consum de tură
     show('screen-setup');
     renderSaves();
   } catch (e) {
